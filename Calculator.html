@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+<h1>Perform Calculations with JS!</h1>
+<p>You can now perform simple calculations by using JavaScript</p>
+<p id="sum"></p>
+<p id="sub"></p>
+<p id="mul"></p>
+<p id="div"></p>
+<script>    
+
+var num1=7;
+var num2=9;
+var sum=num1+num2;
+var sub=num1 - num2;
+var mul=num1 * num2;
+var div=num2 / num1;
+document.getElementById("sum").innerHTML="The added value is: " + sum;
+document.getElementById("sub").innerHTML="The subtracted value is:" + sub;
+document.getElementById("mul").innerHTML="The multiplied value is:" + mul;
+document.getElementById("div").innerHTML="The divided value is:" + div;
+</script>
+</body>
+</html>
